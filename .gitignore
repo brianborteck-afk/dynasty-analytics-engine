@@ -1,0 +1,25 @@
+# credentials
+.env
+
+# Sleeper player cache (large, regenerated on demand)
+players_nfl.json
+
+# debug/scratch scripts
+debug_*.py
+smoke_test.py
+live_test.py
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# R
+.Rhistory
+
+# OS
+.DS_Store
+Thumbs.db
