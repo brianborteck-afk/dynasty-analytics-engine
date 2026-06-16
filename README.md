@@ -1,6 +1,6 @@
 # Dynasty Analytics Engine
 
-A CLI agent that reasons over your real dynasty fantasy football league. Not trivia in a prompt — it pulls live rosters from the Sleeper API, values players with a transparent actuarial model, blends model output against DynastyProcess market consensus, and exposes both through a Claude-powered tool-use loop so you can ask natural-language questions and get answers grounded in your actual data.
+A CLI agent that reasons over your real dynasty fantasy football league, it pulls live rosters from the Sleeper API, values players with a transparent actuarial model, blends model output against DynastyProcess market consensus, and exposes both through a Claude-powered tool-use loop so you can ask natural-language questions and get answers grounded in your actual data.
 
 ## Problem
 
